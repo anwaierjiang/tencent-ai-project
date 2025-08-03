@@ -1,2 +1,8 @@
 console.log('个人网站已加载');
-// 这里可以添加交互逻辑
+
+document.addEventListener('DOMContentLoaded', () => {
+    const header = document.querySelector('header');
+    header.addEventListener('click', () => {
+        alert('欢迎访问我的个人网站！');
+    });
+});
